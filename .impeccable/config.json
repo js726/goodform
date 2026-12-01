@@ -6,5 +6,20 @@
       "maxFindings": 5,
       "maxChars": 8000
     }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "video/saying-yes-safely/scenes.html"
+        ],
+        "createdAt": "2026-12-01T10:06:11.350Z",
+        "reason": "Claude decided: scenes.html is a frame renderer for an illustrated video, not a web page; warm cream is the deliberate wall/paper colour of domestic care-setting scenes within a teal/coral palette"
+      }
+    ]
   }
 }
